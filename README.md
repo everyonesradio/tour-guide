@@ -20,22 +20,21 @@ Tour managers, artist managers, booking agents, merch sellers, and venues that w
 
 **Guest list**
 - Requests from the band and crew, a cap per show, and a door view to check guests in.
-- With the guest's OK, checked-in guests go to FanSync and get a stamp for the show.
+- Export the list after each show.
 
 **Merch table**
 - Stock per item and size, counted in and out at each show.
 - An offline point of sale, with or without a card reader.
 - Works out the venue's cut of merch sales.
-- Optional email signup at checkout, sent to FanSync.
+- Optional email signup at checkout, exported as CSV for your own mailing tool.
 - An end-of-tour report: sales by city, item and size.
 
 **Settlement**
 - A calculator for door deals, guarantees, versus deals and splits after costs, with merch counted in.
 - A settlement sheet both sides can sign off at the end of the night.
 
-## How it connects
+## Data sources
 
-- **FanSync:** show check-ins and merch buyers become fans the artist owns. Each one adds a stamp to the fan's license, and stamps count toward Inner Circle tiers.
 - **Event APIs** (Songkick, Bandsintown, setlist.fm) for importing dates and setlists, listed in the [Music API Index](https://github.com/everyonesradio/community).
 
 ## Principles
